@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "bolt-expo-nativewind",
+    "name": "Sai Nagendra Weds Sushma",
     "slug": "bolt-expo-nativewind",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -24,22 +24,28 @@
     "web": {
       "bundler": "metro",
       "output": "single",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/image.png"
     },
     "plugins": [
       "expo-router",
       "expo-font",
       "expo-web-browser",
-        [
-          "expo-notifications",
-          {
-            "icon": "./assets/images/image.png",
-            "color": "#E879F9"
-          }
-        ]
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/image.png",
+          "color": "#E879F9"
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "40e7fa07-fac8-4d8b-842f-ea09abaa9607"
+      }
     }
   }
 }
